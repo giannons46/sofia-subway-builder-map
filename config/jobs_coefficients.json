@@ -1,0 +1,66 @@
+{
+  "default": {
+    "sqm_per_job": 80,
+    "minimum_jobs": 0
+  },
+  "office": {
+    "sqm_per_job": 18,
+    "minimum_jobs": 1
+  },
+  "retail": {
+    "sqm_per_job": 30,
+    "minimum_jobs": 1
+  },
+  "commercial": {
+    "sqm_per_job": 28,
+    "minimum_jobs": 1
+  },
+  "industrial": {
+    "sqm_per_job": 60,
+    "minimum_jobs": 1
+  },
+  "warehouse": {
+    "sqm_per_job": 120,
+    "minimum_jobs": 1
+  },
+  "school": {
+    "sqm_per_job": 45,
+    "minimum_jobs": 3
+  },
+  "university": {
+    "sqm_per_job": 35,
+    "minimum_jobs": 5
+  },
+  "hospital": {
+    "sqm_per_job": 35,
+    "minimum_jobs": 5
+  },
+  "clinic": {
+    "sqm_per_job": 40,
+    "minimum_jobs": 2
+  },
+  "hotel": {
+    "sqm_per_job": 50,
+    "minimum_jobs": 2
+  },
+  "civic": {
+    "sqm_per_job": 40,
+    "minimum_jobs": 2
+  },
+  "religious": {
+    "sqm_per_job": 120,
+    "minimum_jobs": 1
+  },
+  "transport": {
+    "sqm_per_job": 70,
+    "minimum_jobs": 1
+  },
+  "residential": {
+    "sqm_per_job": 1000,
+    "minimum_jobs": 0
+  },
+  "mixed_use": {
+    "sqm_per_job": 45,
+    "minimum_jobs": 1
+  }
+}

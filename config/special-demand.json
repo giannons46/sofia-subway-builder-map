@@ -1,0 +1,27 @@
+{
+  "category_reallocation": {
+    "students": {"share": 0.15},
+    "other_urban": {"share": 0.105}
+  },
+  "attractions": [
+    {"id":"sofia_airport","name":"Sofia Airport","category":"airports","source_category":"other_urban","weight":15,"lat":42.68899,"lon":23.40334},
+    {"id":"sofia_university","name":"Sofia University St. Kliment Ohridski","category":"universities","source_category":"students","weight":35,"lat":42.69306,"lon":23.33525},
+    {"id":"technical_university","name":"Technical University of Sofia","category":"universities","source_category":"students","weight":30,"lat":42.65705,"lon":23.35564},
+    {"id":"new_bulgarian_university","name":"New Bulgarian University","category":"universities","source_category":"students","weight":20,"lat":42.67791,"lon":23.25287},
+    {"id":"pirogov","name":"Pirogov Emergency Hospital","category":"hospitals","source_category":"other_urban","weight":10,"lat":42.69031,"lon":23.30839},
+    {"id":"alexandrovska","name":"Alexandrovska University Hospital","category":"hospitals","source_category":"other_urban","weight":8,"lat":42.68422,"lon":23.30964},
+    {"id":"vasil_levski_stadium","name":"Vasil Levski National Stadium","category":"entertainment","source_category":"other_urban","weight":5,"lat":42.68756,"lon":23.33525},
+    {"id":"arena_8888_sofia","name":"Arena 8888 Sofia","category":"entertainment","source_category":"other_urban","weight":5,"lat":42.67124,"lon":23.36936},
+    {"id":"paradise_center","name":"Paradise Center","category":"entertainment","source_category":"other_urban","weight":8,"lat":42.65774,"lon":23.31479},
+    {"id":"the_mall","name":"The Mall","category":"entertainment","source_category":"other_urban","weight":7,"lat":42.66073,"lon":23.38307},
+    {"id":"serdika_center","name":"Serdika Center","category":"entertainment","source_category":"other_urban","weight":7,"lat":42.69163,"lon":23.35349}
+  ],
+  "notes": {
+    "method":"Reallocate existing student and other-urban trips toward named real-world attractors.",
+    "population_added":0,
+    "workers_modified":false,
+    "student_special_share":0.15,
+    "other_urban_special_share":0.105,
+    "event_demand":"Conservative daily baseline, not peak event attendance."
+  }
+}

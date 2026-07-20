@@ -1,0 +1,21 @@
+{
+  "name": "Sofia",
+  "code": "SOF",
+  "description": "Build and operate a metro network for Sofia, Bulgaria",
+  "population": 1229754,
+  "initialViewState": {
+    "zoom": 12.3,
+    "latitude": 42.6977,
+    "longitude": 23.3219,
+    "bearing": 0
+  },
+  "minZoom": 9,
+  "tileMaxZoom": 15,
+  "mod": {
+    "id": "sofia-city",
+    "name": "Sofia City",
+    "version": "1.0.0",
+    "author": "Sofia Mod Project",
+    "description": "Custom Sofia city for Subway Builder"
+  }
+}

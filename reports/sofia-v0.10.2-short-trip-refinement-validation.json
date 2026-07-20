@@ -1,0 +1,113 @@
+{
+  "version": "0.10.2",
+  "population_total": 1229754,
+  "points": 2793,
+  "groups": 436879,
+  "parameters": {
+    "student_local_share": 0.1,
+    "other_local_share": 0.28,
+    "minimum_nonlocal_distance_m": 800,
+    "short_trip_penalty_under_m": 1200,
+    "short_trip_weight": 0.35
+  },
+  "before": {
+    "all": {
+      "people": 1229754,
+      "groups": 431619,
+      "self_zone_people": 185880,
+      "under_800m_people": 202702,
+      "under_1200m_people": 225541,
+      "under_800m_share": 0.164831,
+      "under_1200m_share": 0.183403
+    },
+    "workers": {
+      "people": 552705,
+      "groups": 264344,
+      "self_zone_people": 480,
+      "under_800m_people": 15416,
+      "under_1200m_people": 34422,
+      "under_800m_share": 0.027892,
+      "under_1200m_share": 0.062279
+    },
+    "students": {
+      "people": 209058,
+      "groups": 46186,
+      "self_zone_people": 31231,
+      "under_800m_people": 32139,
+      "under_1200m_people": 33742,
+      "under_800m_share": 0.153732,
+      "under_1200m_share": 0.1614
+    },
+    "other_urban": {
+      "people": 385833,
+      "groups": 48531,
+      "self_zone_people": 154135,
+      "under_800m_people": 154902,
+      "under_1200m_people": 156660,
+      "under_800m_share": 0.401474,
+      "under_1200m_share": 0.406031
+    },
+    "special": {
+      "people": 82158,
+      "groups": 72558,
+      "self_zone_people": 34,
+      "under_800m_people": 245,
+      "under_1200m_people": 717,
+      "under_800m_share": 0.002982,
+      "under_1200m_share": 0.008727
+    }
+  },
+  "after": {
+    "all": {
+      "people": 1229754,
+      "groups": 436879,
+      "self_zone_people": 129218,
+      "under_800m_people": 144374,
+      "under_1200m_people": 164114,
+      "under_800m_share": 0.117401,
+      "under_1200m_share": 0.133453
+    },
+    "workers": {
+      "people": 552705,
+      "groups": 264344,
+      "self_zone_people": 480,
+      "under_800m_people": 15416,
+      "under_1200m_people": 34422,
+      "under_800m_share": 0.027892,
+      "under_1200m_share": 0.062279
+    },
+    "students": {
+      "people": 209058,
+      "groups": 46515,
+      "self_zone_people": 20811,
+      "under_800m_people": 20811,
+      "under_1200m_people": 21032,
+      "under_800m_share": 0.099547,
+      "under_1200m_share": 0.100604
+    },
+    "other_urban": {
+      "people": 385833,
+      "groups": 49374,
+      "self_zone_people": 107887,
+      "under_800m_people": 107887,
+      "under_1200m_people": 107923,
+      "under_800m_share": 0.279621,
+      "under_1200m_share": 0.279714
+    },
+    "special": {
+      "people": 82158,
+      "groups": 76646,
+      "self_zone_people": 40,
+      "under_800m_people": 260,
+      "under_1200m_people": 737,
+      "under_800m_share": 0.003165,
+      "under_1200m_share": 0.008971
+    }
+  },
+  "invariants": {
+    "population_unchanged": true,
+    "workers_unchanged": true,
+    "jobs_unchanged": true,
+    "special_attractor_totals_unchanged": true
+  }
+}

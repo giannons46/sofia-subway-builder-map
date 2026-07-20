@@ -1,0 +1,243 @@
+{
+  "meta": {
+    "city": "Sofia",
+    "code": "SOF",
+    "description": "Parametri centralizzati della pipeline Sofia Mod. Ogni step legge da qui invece di avere numeri hardcoded.",
+    "schema_version": "0.1.0"
+  },
+  "crs": {
+    "geographic": "EPSG:4326",
+    "metric": "EPSG:32634",
+    "census": "EPSG:3035"
+  },
+  "network": {
+    "snap_tolerance_m": 2.0,
+    "roundabout_oneway": true,
+    "min_speed_kmh_for_time": 5,
+    "max_speed_kmh_for_time": 140,
+    "default_speed_kmh": 30,
+    "min_giant_component_edge_fraction": 0.8
+  },
+  "population": {
+    "household_size": 2.3,
+    "residential_share": {
+      "residential": 1.0,
+      "other": 0.7,
+      "office": 0.0,
+      "retail": 0.1,
+      "hospitality": 0.0,
+      "healthcare": 0.0,
+      "education": 0.0,
+      "industrial": 0.0,
+      "parking": 0.0,
+      "religious": 0.0,
+      "_default": 0.7
+    }
+  },
+  "jobs": {
+    "sqm_per_job": {
+      "office": 18,
+      "retail": 30,
+      "food": 25,
+      "services": 30,
+      "healthcare": 40,
+      "education": 45,
+      "culture": 60,
+      "tourism": 50,
+      "hospitality": 50,
+      "leisure": 80,
+      "transport": 100,
+      "industrial": 60,
+      "religious": 200,
+      "other": 200,
+      "residential": 1500,
+      "parking": 5000
+    },
+    "job_min_floor_area_m2": 30,
+    "sqm_per_student": 12,
+    "student_categories": [
+      "education"
+    ],
+    "workplace_poi_categories": [
+      "office",
+      "retail",
+      "food",
+      "services",
+      "healthcare",
+      "education",
+      "culture"
+    ],
+    "poi_attraction_coef": 1.0
+  },
+  "game_export": {
+    "buildings_index": {
+      "cell_size_deg": 0.0015,
+      "foundation_base_m": 2.0,
+      "foundation_per_level_m": 0.4,
+      "foundation_max_m": 20.0,
+      "coord_decimals": 6
+    },
+    "roads": {
+      "road_class_map": {
+        "motorway": "highway",
+        "arterial": "major",
+        "collector": "medium",
+        "local": "minor",
+        "service": "minor",
+        "other": "minor"
+      },
+      "coord_decimals": 6
+    }
+  },
+  "gravity": {
+    "deterrence": "exponential",
+    "beta_per_min": 0.04,
+    "intrazonal_time_s": 300,
+    "intrazonal_dist_m": 500,
+    "max_destinations_per_origin": 40,
+    "min_flow": 1,
+    "point_id_prefix": "sof_dp_",
+    "pop_id_prefix": "sof_pop_",
+    "destination_expansion_step": 10,
+    "ipf_tolerance": 1e-08,
+    "ipf_max_iterations": 20000,
+    "directed_fallback_penalty": 1.15
+  },
+  "zones": {
+    "connectors_per_zone": 3,
+    "max_connector_dist_m": 1500,
+    "connector_speed_kmh": 20,
+    "restrict_to_component": 0,
+    "keep_empty_zones": true,
+    "clip_to_boundary": true
+  },
+  "validation": {
+    "min_features": {
+      "buildings": 50000,
+      "roads": 20000,
+      "railways": 500,
+      "transit": 500,
+      "pois": 5000
+    },
+    "required_columns": {
+      "buildings": [
+        "geometry",
+        "area_m2",
+        "perimeter_m",
+        "building_category",
+        "levels",
+        "estimated_height_m",
+        "floor_area_m2",
+        "demand_weight"
+      ],
+      "roads": [
+        "geometry",
+        "length_m",
+        "road_class",
+        "speed_kmh",
+        "lanes_numeric",
+        "oneway_bool",
+        "capacity_index"
+      ],
+      "railways": [
+        "geometry",
+        "length_m",
+        "rail_category",
+        "is_active",
+        "is_urban_transit"
+      ],
+      "transit": [
+        "geometry",
+        "transit_category"
+      ],
+      "pois": [
+        "geometry",
+        "poi_category",
+        "attraction_weight"
+      ]
+    },
+    "geometry": {
+      "max_invalid_fraction": 0.0,
+      "max_empty_fraction": 0.0,
+      "max_null_fraction": 0.0
+    },
+    "duplicates": {
+      "max_osm_id_duplicate_fraction": 0.01,
+      "max_geometry_duplicate_fraction": 0.01
+    },
+    "category_balance": {
+      "neutral_categories": [
+        "other",
+        "unknown",
+        "none",
+        ""
+      ],
+      "max_single_category_fraction": 0.9,
+      "fields": {
+        "buildings": "building_category",
+        "pois": "poi_category",
+        "railways": "rail_category"
+      }
+    },
+    "value_ranges": {
+      "roads.speed_kmh": [
+        5,
+        140
+      ],
+      "roads.lanes_numeric": [
+        1,
+        12
+      ],
+      "roads.length_m": [
+        0.1,
+        20000
+      ],
+      "buildings.levels": [
+        1,
+        80
+      ],
+      "buildings.area_m2": [
+        1,
+        500000
+      ],
+      "buildings.estimated_height_m": [
+        0,
+        400
+      ]
+    },
+    "coverage": {
+      "census_populated_min_building_coverage": 0.9,
+      "boundary_min_feature_fraction_inside": 0.98
+    },
+    "expected_categories": {
+      "buildings": [
+        "residential",
+        "office",
+        "retail",
+        "industrial"
+      ],
+      "railways": [
+        "metro",
+        "tram_or_light_rail",
+        "heavy_rail"
+      ],
+      "transit": [
+        "metro_entrance",
+        "tram_stop",
+        "bus_stop"
+      ]
+    }
+  },
+  "adaptive_grid": {
+    "enabled": true,
+    "grid_crs": "EPSG:3035",
+    "base_resolution_m": 1000,
+    "medium_resolution_m": 500,
+    "high_resolution_m": 250,
+    "low_population_threshold": 500,
+    "high_population_threshold": 2000,
+    "weighting": "residential_floor_area",
+    "drop_empty_subcells": true,
+    "target_total_jobs": 552705
+  }
+}
